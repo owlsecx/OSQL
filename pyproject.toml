@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osql"
+version = "1.0"
+description = "SQL injection scanner for authorized testing - GET/POST, headers, error-based, boolean-blind and time-based"
+readme = "README.md"
+requires-python = ">=3.7"
+license = { text = "GPL-3.0" }
+authors = [{ name = "Khaled.s.Haddad" }]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OSQL = "osql.cli:main"
+
+[tool.setuptools]
+packages = ["osql"]
