@@ -40,7 +40,11 @@ def export_csv(findings: List[Dict], label: str = "report") -> str:
         print(color("  [!] No findings to export.", C.YELLOW))
         return ""
     try:
-        keys = list(findings[0].keys())
+        keys: List[str] = []
+        for item in findings:
+            for k in item.keys():
+                if k not in keys:
+                    keys.append(k)
         with open(path, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=keys)
             writer.writeheader()
