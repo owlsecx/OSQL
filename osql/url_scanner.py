@@ -83,7 +83,6 @@ class URLScanner:
                   color("RESULT", C.DIM))
             print(color("  " + "─" * 75, C.DIM))
 
-            found = False
             for idx, payload in enumerate(ERROR_PAYLOADS):
                 result["tested"] += 1
                 resp = self.detector.inject_get_param(url, param, payload)
@@ -114,7 +113,6 @@ class URLScanner:
                           color(str(length).ljust(8), C.DIM) +
                           color("DB: " + db_type, C.RED + C.BOLD))
                     logger._logger.vuln(f"error-based SQLi: param={param} db={db_type} payload={payload}")
-                    found = True
                     break
 
                 if diff > 500:
