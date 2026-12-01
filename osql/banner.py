@@ -6,7 +6,7 @@ from .ui import C, color
 #   BANNER & UI
 # ═══════════════════════════════════════════════════════════════
 
-VERSION = "1.0"
+VERSION = "1.0.1"
 
 def banner():
     print(color(r"""

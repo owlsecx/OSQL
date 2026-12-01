@@ -11,7 +11,7 @@
 #
 #   Author  : khaled.s.haddad
 #   Website : owlsec.org
-#   Version : 1.0
+#   Version : 1.0.1
 #   License : GPL-3.0
 #
 #   For authorized security testing only.
