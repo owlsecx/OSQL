@@ -13,7 +13,7 @@ GET · POST · Headers · Error-based · Boolean-blind · Time-based · Batch</p
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OSQL/releases/tag/v1.0.1"><b>⬇️ Download v1.0.1</b></a> ·
+  <a href="https://github.com/owlsecx/OSQL/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -78,7 +78,7 @@ time-based checks in one place, with a clear report at the end. That is OSQL.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `OSQL` from the
-[v1.0.1 release](https://github.com/owlsecx/OSQL/releases/tag/v1.0.1):
+[v1.0 release](https://github.com/owlsecx/OSQL/releases/tag/v1.0):
 
 ```bash
 chmod +x OSQL
